@@ -1,0 +1,17 @@
+-- Configuração do GIT
+git config --global user.name Carloss113
+git config --global user.email karloskadu2706@gmail.com
+
+-- Criar um projeto vazio
+npx create-expo-app@latest calculadora --template blank
+
+-- Toda aula ao começar
+cd calculadora
+npm i
+
+-- Executar o projeto
+npx expo start --android
+
+
+
+
